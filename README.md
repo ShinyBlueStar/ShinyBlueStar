@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I’m ShinyBlueStar</h1>
-<p align="center"><strong>senior software engineer</strong></p>
+<p align="center"><strong>Senior Software Engineer</strong></p>
 
 I’ve spent 7+ years building Java services for banking, payments, and credit. I’m especially interested in what happens when a request times out, a message arrives twice, or a customer retries a payment.
 
